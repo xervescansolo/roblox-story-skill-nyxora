@@ -1,0 +1,15 @@
+.env
+node_modules/
+engine/node_modules/
+engine/out/
+engine/stills/
+engine/voice/
+engine/history.json
+engine/.fk-gl
+*.log
+out/
+voice/
+stills/
+done/
+.DS_Store
+__pycache__/

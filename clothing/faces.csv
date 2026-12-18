@@ -1,0 +1,379 @@
+name,style,expression,catalog_url_or_source,asset_id,asset_type_id,creator,price_robux,engine_file,notes
+neutral,engine_named_face,neutral,engine/faces/pack.json,,,,,eyes-Normal.png+mouth-Normal.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+smile,engine_named_face,smile,engine/faces/pack.json,,,,,eyes-Happy.png+mouth-Happy.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+smirk,engine_named_face,smirk,engine/faces/pack.json,,,,,eyes-RaisedEyebrow.png+mouth-smirk.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+frown,engine_named_face,frown,engine/faces/pack.json,,,,,eyes-Grumpy.png+mouth-Sad.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+sad,engine_named_face,sad,engine/faces/pack.json,,,,,eyes-sadsquint.png+mouth-Sad.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+angry,engine_named_face,angry,engine/faces/pack.json,,,,,eyes-AngryEyes.png+mouth-angryteeth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+determined,engine_named_face,determined,engine/faces/pack.json,,,,,eyes-focusedsquint.png+mouth-Normal.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+oh,engine_named_face,oh,engine/faces/pack.json,,,,,eyes-Normal.png+mouth-Oooh.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+talk,engine_named_face,talk,engine/faces/pack.json,,,,,eyes-Normal.png+mouth-a.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+scream,engine_named_face,scream,engine/faces/pack.json,,,,,eyes-Scared.png+mouth-yell.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+shout,engine_named_face,shout,engine/faces/pack.json,,,,,eyes-AngryEyesBEST.png+mouth-yellteeth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+scared,engine_named_face,scared,engine/faces/pack.json,,,,,eyes-Scared.png+mouth-Oooh.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+freezing,engine_named_face,freezing,engine/faces/pack.json,,,,,eyes-ScaredSquint.png+mouth-teeth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+cry,engine_named_face,cry,engine/faces/pack.json,,,,,eyes-sadsquint.png+mouth-yellingsad.png+decal-TearDrops.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+glasses,engine_named_face,glasses,engine/faces/pack.json,,,,,eyes-Normal.png+mouth-Normal.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+happy,engine_named_face,happy,engine/faces/pack.json,,,,,eyes-Happy.png+mouth-HappyOpened.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+sleep,engine_named_face,sleep,engine/faces/pack.json,,,,,eyes-ClosedEyes.png+mouth-Normal.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+grin,engine_named_face,grin,engine/faces/pack.json,,,,,eyes-Excited.png+mouth-happyteethmouth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+cute,engine_named_face,cute,engine/faces/pack.json,,,,,eyes-Cute1.png+mouth-cutemouth.png+decal-Blush.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+wink,engine_named_face,wink,engine/faces/pack.json,,,,,eyes-wink_left.png+mouth-smirk.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+love,engine_named_face,love,engine/faces/pack.json,,,,,eyes-Cute2.png+mouth-kiss.png+decal-Blush.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+cool,engine_named_face,cool,engine/faces/pack.json,,,,,eyes-nonchalant.png+mouth-smirk.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+worried,engine_named_face,worried,engine/faces/pack.json,,,,,eyes-concerned.png+mouth-SadHalf.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+teeth,engine_named_face,teeth,engine/faces/pack.json,,,,,eyes-Grumpy.png+mouth-teeth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+dizzy,engine_named_face,dizzy,engine/faces/pack.json,,,,,eyes-crazy.png+mouth-derp.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+epic,engine_named_face,epic,engine/faces/pack.json,,,,,eyes-Excited.png+mouth-yellhappyteeth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+laugh,engine_named_face,laugh,engine/faces/pack.json,,,,,eyes-DefaultHappyFaceEyes.png+mouth-happyyellingteeth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+squint,engine_named_face,squint,engine/faces/pack.json,,,,,eyes-Squint.png+mouth-Normal.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+bored,engine_named_face,bored,engine/faces/pack.json,,,,,eyes-Tired.png+mouth-neutral.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+cat,engine_named_face,cat,engine/faces/pack.json,,,,,eyes-Happy.png+mouth-cutermouth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+tongue,engine_named_face,tongue,engine/faces/pack.json,,,,,eyes-Happy.png+mouth-derp.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+stare,engine_named_face,stare,engine/faces/pack.json,,,,,eyes-blockysideeye.png+mouth-Normal.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+star,engine_named_face,star,engine/faces/pack.json,,,,,eyes-Excited.png+mouth-HappyOpened.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+spiral,engine_named_face,spiral,engine/faces/pack.json,,,,,eyes-crazy.png+mouth-confusedmouth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+fang,engine_named_face,fang,engine/faces/pack.json,,,,,eyes-evil.png+mouth-agressivef.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+lash,engine_named_face,lash,engine/faces/pack.json,,,,,eyes-Cute2.png+mouth-cutermouth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+buck,engine_named_face,buck,engine/faces/pack.json,,,,,eyes-Excited.png+mouth-teethmouth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+shy,engine_named_face,shy,engine/faces/pack.json,,,,,eyes-peek.png+mouth-cutermouthsad.png+decal-Blush.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+sharp,engine_named_face,sharp,engine/faces/pack.json,,,,,eyes-AngrySquint.png+mouth-angryteeth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+fangs,engine_named_face,fangs,engine/faces/pack.json,,,,,eyes-evil.png+mouth-agressivef.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+xd,engine_named_face,xd,engine/faces/pack.json,,,,,eyes-ClosedEyes.png+mouth-happyyelling.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+shock,engine_named_face,shock,engine/faces/pack.json,,,,,eyes-Scared.png+mouth-Oooh.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+sweat,engine_named_face,sweat,engine/faces/pack.json,,,,,eyes-stressed.png+mouth-SadHalf.png+decal-TearDrop.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+tear,engine_named_face,tear,engine/faces/pack.json,,,,,eyes-sadsquint.png+mouth-sad.png+decal-TearDrop.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+shine,engine_named_face,shine,engine/faces/pack.json,,,,,eyes-Cute1.png+mouth-happycloser.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+mad,engine_named_face,mad,engine/faces/pack.json,,,,,eyes-AngryEyes.png+mouth-angryteeth.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+blank,engine_named_face,blank,engine/faces/pack.json,,,,,eyes-Normal.png,"renderer-ready named face; Narrow Animation Face Pack, made for the owner by a friend (used with permission)"
+AngryBlink,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-AngryBlink.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+AngryEyes,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-AngryEyes.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+AngryEyesBEST,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-AngryEyesBEST.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+AngryEyesiv,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-AngryEyesiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+AngrySquint,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-AngrySquint.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+AngrySquintBetter,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-AngrySquintBetter.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+Blink,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-Blink.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+Blinkeyebrow,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-Blinkeyebrow.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+ClosedEyes,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-ClosedEyes.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+ConfusedBlink,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-ConfusedBlink.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+ConfusedBlinkiv,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-ConfusedBlinkiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlinkiv.png
+Cute1,engine_eyes,cute,engine/faces/catalog.json,,,,,eyes-Cute1.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Cute1iv,engine_eyes,cute,engine/faces/catalog.json,,,,,eyes-Cute1iv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Cute2,engine_eyes,cute,engine/faces/catalog.json,,,,,eyes-Cute2.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Cute2iv,engine_eyes,cute,engine/faces/catalog.json,,,,,eyes-Cute2iv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Dead,engine_eyes,dead,engine/faces/catalog.json,,,,,eyes-Dead.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Dead2,engine_eyes,dead,engine/faces/catalog.json,,,,,eyes-Dead2.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Deadiv,engine_eyes,dead,engine/faces/catalog.json,,,,,eyes-Deadiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+DefaultHappyFaceEyes,engine_eyes,happy,engine/faces/catalog.json,,,,,eyes-DefaultHappyFaceEyes.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-Happy.png
+DefaultHappyFaceEyesbutupsidedowm,engine_eyes,happy,engine/faces/catalog.json,,,,,eyes-DefaultHappyFaceEyesbutupsidedowm.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-Happy.png
+Excited,engine_eyes,happy,engine/faces/catalog.json,,,,,eyes-Excited.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-Happy.png
+Grumpy,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-Grumpy.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+Happy,engine_eyes,happy,engine/faces/catalog.json,,,,,eyes-Happy.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-Happy.png
+Happy2,engine_eyes,happy,engine/faces/catalog.json,,,,,eyes-Happy2.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-Happy.png
+HardBlink,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-HardBlink.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+HardBlink2,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-HardBlink2.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+Normal,engine_eyes,calm,engine/faces/catalog.json,,,,,eyes-Normal.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Normal2,engine_eyes,calm,engine/faces/catalog.json,,,,,eyes-Normal2.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Normal3,engine_eyes,calm,engine/faces/catalog.json,,,,,eyes-Normal3.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Normaleyebrow,engine_eyes,calm,engine/faces/catalog.json,,,,,eyes-Normaleyebrow.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-Blinkeyebrow.png
+RaisedEyebrow,engine_eyes,smug,engine/faces/catalog.json,,,,,eyes-RaisedEyebrow.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-raisedeyebrowblink.png
+Scared,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-Scared.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+ScaredSquint,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-ScaredSquint.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+Squint,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-Squint.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+SquintEyebrow,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-SquintEyebrow.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+SquintEyebrowiv,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-SquintEyebrowiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+Tired,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-Tired.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+Tired2,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-Tired2.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+angry_eyes,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-angry_eyes.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+blockysideeye,engine_eyes,smug,engine/faces/catalog.json,,,,,eyes-blockysideeye.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-raisedeyebrowblink.png
+blockysideeyeiv,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-blockysideeyeiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlinkiv.png
+concerned,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-concerned.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+concernedgrumpy,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-concernedgrumpy.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+confused,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-confused.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+confusediv,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-confusediv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlinkiv.png
+crazyiv,engine_eyes,crazy,engine/faces/catalog.json,,,,,eyes-crazyiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+devestoahh,engine_eyes,crazy,engine/faces/catalog.json,,,,,eyes-devestoahh.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+devestoahhiv,engine_eyes,crazy,engine/faces/catalog.json,,,,,eyes-devestoahhiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+evil,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-evil.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+evil_iv,engine_eyes,angry,engine/faces/catalog.json,,,,,eyes-evil_iv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-AngryBlink.png
+exaggeratedblink,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-exaggeratedblink.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+eyebrowblink,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-eyebrowblink.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+eyebrowconfused,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-eyebrowconfused.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+eyebrowconfusediv,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-eyebrowconfusediv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlinkiv.png
+eyebrowconfusedraised,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-eyebrowconfusedraised.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+eyebrowconfusedraisediv,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-eyebrowconfusedraisediv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlinkiv.png
+eyebrowscared,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-eyebrowscared.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-Blinkeyebrow.png
+focusedsquint,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-focusedsquint.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+focusedsquintscared,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-focusedsquintscared.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+happyeyebrow,engine_eyes,happy,engine/faces/catalog.json,,,,,eyes-happyeyebrow.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-Blinkeyebrow.png
+nonchalant,engine_eyes,smug,engine/faces/catalog.json,,,,,eyes-nonchalant.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-raisedeyebrowblink.png
+originaltired,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-originaltired.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+peek,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-peek.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+peekiv,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-peekiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlinkiv.png
+raisedeyebrowblink,engine_eyes,smug,engine/faces/catalog.json,,,,,eyes-raisedeyebrowblink.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-raisedeyebrowblink.png
+relived,engine_eyes,happy,engine/faces/catalog.json,,,,,eyes-relived.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-Happy.png
+sadscaredsquint,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-sadscaredsquint.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+sadsquint,engine_eyes,sad,engine/faces/catalog.json,,,,,eyes-sadsquint.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+sideeye_browleft,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-sideeye_browleft.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+sideeye_browroght,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-sideeye_browroght.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+sideeye_left,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-sideeye_left.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+sideeye_right,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-sideeye_right.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+squintblink,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-squintblink.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+squintblinkiv,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-squintblinkiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+stressed,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-stressed.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+superfocusedsquint,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-superfocusedsquint.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+superfocusedsquintscared,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-superfocusedsquintscared.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+thinking,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-thinking.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+tired,engine_eyes,tired,engine/faces/catalog.json,,,,,eyes-tired.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-squintblink.png
+twitch,engine_eyes,crazy,engine/faces/catalog.json,,,,,eyes-twitch.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+twitchiv,engine_eyes,crazy,engine/faces/catalog.json,,,,,eyes-twitchiv.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+wink_left,engine_eyes,smug,engine/faces/catalog.json,,,,,eyes-wink_left.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-raisedeyebrowblink.png
+wink_left_scared,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-wink_left_scared.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+wink_right,engine_eyes,smug,engine/faces/catalog.json,,,,,eyes-wink_right.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-raisedeyebrowblink.png
+wink_right_scared,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-wink_right_scared.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+wondering,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-wondering.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+wonderingraised,engine_eyes,confused,engine/faces/catalog.json,,,,,eyes-wonderingraised.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ConfusedBlink.png
+wonderingraisedscared,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-wonderingraisedscared.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+wonderingscared,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-wonderingscared.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+worried_sad,engine_eyes,scared,engine/faces/catalog.json,,,,,eyes-worried_sad.png,pair eyes+mouth(+decal) per facepair rules; blink=eyes-ClosedEyes.png
+AngryOpened,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-AngryOpened.png,pair eyes+mouth(+decal) per facepair rules; blink=
+AngryOpened2,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-AngryOpened2.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Happy,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-Happy.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Happy2,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-Happy2.png,pair eyes+mouth(+decal) per facepair rules; blink=
+HappyHalf,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-HappyHalf.png,pair eyes+mouth(+decal) per facepair rules; blink=
+HappyHalf2,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-HappyHalf2.png,pair eyes+mouth(+decal) per facepair rules; blink=
+HappyHalf3,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-HappyHalf3.png,pair eyes+mouth(+decal) per facepair rules; blink=
+HappyHalfiv,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-HappyHalfiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+HappyOpened,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-HappyOpened.png,pair eyes+mouth(+decal) per facepair rules; blink=
+HappyOpened2,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-HappyOpened2.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Normal,engine_mouth,calm,engine/faces/catalog.json,,,,,mouth-Normal.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Normal2,engine_mouth,calm,engine/faces/catalog.json,,,,,mouth-Normal2.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Oooh,engine_mouth,scared,engine/faces/catalog.json,,,,,mouth-Oooh.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Oooh2,engine_mouth,scared,engine/faces/catalog.json,,,,,mouth-Oooh2.png,pair eyes+mouth(+decal) per facepair rules; blink=
+SUPERmuchymunchy,engine_mouth,crazy,engine/faces/catalog.json,,,,,mouth-SUPERmuchymunchy.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Sad,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-Sad.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Sad2,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-Sad2.png,pair eyes+mouth(+decal) per facepair rules; blink=
+SadHalf,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-SadHalf.png,pair eyes+mouth(+decal) per facepair rules; blink=
+SadHalf2,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-SadHalf2.png,pair eyes+mouth(+decal) per facepair rules; blink=
+SadHalf3,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-SadHalf3.png,pair eyes+mouth(+decal) per facepair rules; blink=
+SadHalfiv,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-SadHalfiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+a,engine_mouth,calm,engine/faces/catalog.json,,,,,mouth-a.png,pair eyes+mouth(+decal) per facepair rules; blink=
+agressivef,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-agressivef.png,pair eyes+mouth(+decal) per facepair rules; blink=
+agressivefiv,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-agressivefiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+angryteeth,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-angryteeth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+confusedmouth,engine_mouth,crazy,engine/faces/catalog.json,,,,,mouth-confusedmouth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+confusedmouthiv,engine_mouth,crazy,engine/faces/catalog.json,,,,,mouth-confusedmouthiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+craving,engine_mouth,love,engine/faces/catalog.json,,,,,mouth-craving.png,pair eyes+mouth(+decal) per facepair rules; blink=
+cravingiv,engine_mouth,love,engine/faces/catalog.json,,,,,mouth-cravingiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+cutemouth,engine_mouth,cute,engine/faces/catalog.json,,,,,mouth-cutemouth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+cutemouthiv,engine_mouth,cute,engine/faces/catalog.json,,,,,mouth-cutemouthiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+cutermouth,engine_mouth,cute,engine/faces/catalog.json,,,,,mouth-cutermouth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+cutermouthleft,engine_mouth,cute,engine/faces/catalog.json,,,,,mouth-cutermouthleft.png,pair eyes+mouth(+decal) per facepair rules; blink=
+cutermouthright,engine_mouth,cute,engine/faces/catalog.json,,,,,mouth-cutermouthright.png,pair eyes+mouth(+decal) per facepair rules; blink=
+cutermouthsad,engine_mouth,cute,engine/faces/catalog.json,,,,,mouth-cutermouthsad.png,pair eyes+mouth(+decal) per facepair rules; blink=
+cutermouthsadleft,engine_mouth,cute,engine/faces/catalog.json,,,,,mouth-cutermouthsadleft.png,pair eyes+mouth(+decal) per facepair rules; blink=
+cutermouthsadright,engine_mouth,cute,engine/faces/catalog.json,,,,,mouth-cutermouthsadright.png,pair eyes+mouth(+decal) per facepair rules; blink=
+derp,engine_mouth,crazy,engine/faces/catalog.json,,,,,mouth-derp.png,pair eyes+mouth(+decal) per facepair rules; blink=
+derpiv,engine_mouth,crazy,engine/faces/catalog.json,,,,,mouth-derpiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+eeeeeeee,engine_mouth,calm,engine/faces/catalog.json,,,,,mouth-eeeeeeee.png,pair eyes+mouth(+decal) per facepair rules; blink=
+f,engine_mouth,calm,engine/faces/catalog.json,,,,,mouth-f.png,pair eyes+mouth(+decal) per facepair rules; blink=
+gr,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-gr.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happya,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happya.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happyclosed,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happyclosed.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happycloser,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happycloser.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happye,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happye.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happygr,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happygr.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happyr,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happyr.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happyrteeth,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happyrteeth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happys,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happys.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happyteethcloser,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happyteethcloser.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happyteethmouth,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happyteethmouth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happyyelling,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happyyelling.png,pair eyes+mouth(+decal) per facepair rules; blink=
+happyyellingteeth,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-happyyellingteeth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+kiss,engine_mouth,love,engine/faces/catalog.json,,,,,mouth-kiss.png,pair eyes+mouth(+decal) per facepair rules; blink=
+kissiv,engine_mouth,love,engine/faces/catalog.json,,,,,mouth-kissiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+muchymunchy,engine_mouth,crazy,engine/faces/catalog.json,,,,,mouth-muchymunchy.png,pair eyes+mouth(+decal) per facepair rules; blink=
+munching,engine_mouth,crazy,engine/faces/catalog.json,,,,,mouth-munching.png,pair eyes+mouth(+decal) per facepair rules; blink=
+munchingboth,engine_mouth,crazy,engine/faces/catalog.json,,,,,mouth-munchingboth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+munchingiv,engine_mouth,crazy,engine/faces/catalog.json,,,,,mouth-munchingiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+neutral,engine_mouth,calm,engine/faces/catalog.json,,,,,mouth-neutral.png,pair eyes+mouth(+decal) per facepair rules; blink=
+o,engine_mouth,scared,engine/faces/catalog.json,,,,,mouth-o.png,pair eyes+mouth(+decal) per facepair rules; blink=
+oh,engine_mouth,scared,engine/faces/catalog.json,,,,,mouth-oh.png,pair eyes+mouth(+decal) per facepair rules; blink=
+s,engine_mouth,calm,engine/faces/catalog.json,,,,,mouth-s.png,pair eyes+mouth(+decal) per facepair rules; blink=
+sad,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-sad.png,pair eyes+mouth(+decal) per facepair rules; blink=
+sad2better,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-sad2better.png,pair eyes+mouth(+decal) per facepair rules; blink=
+sadclosed,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-sadclosed.png,pair eyes+mouth(+decal) per facepair rules; blink=
+sadcloser,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-sadcloser.png,pair eyes+mouth(+decal) per facepair rules; blink=
+sade,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-sade.png,pair eyes+mouth(+decal) per facepair rules; blink=
+sadeeeeeeee,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-sadeeeeeeee.png,pair eyes+mouth(+decal) per facepair rules; blink=
+sadrteeth,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-sadrteeth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+smiriiv,engine_mouth,smug,engine/faces/catalog.json,,,,,mouth-smiriiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+smirk,engine_mouth,smug,engine/faces/catalog.json,,,,,mouth-smirk.png,pair eyes+mouth(+decal) per facepair rules; blink=
+smirksad,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-smirksad.png,pair eyes+mouth(+decal) per facepair rules; blink=
+smirksadiv,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-smirksadiv.png,pair eyes+mouth(+decal) per facepair rules; blink=
+teeth,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-teeth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+teethcloser,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-teethcloser.png,pair eyes+mouth(+decal) per facepair rules; blink=
+teethmouth,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-teethmouth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+yell,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-yell.png,pair eyes+mouth(+decal) per facepair rules; blink=
+yellhappy,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-yellhappy.png,pair eyes+mouth(+decal) per facepair rules; blink=
+yellhappyteeth,engine_mouth,happy,engine/faces/catalog.json,,,,,mouth-yellhappyteeth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+yellingsad,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-yellingsad.png,pair eyes+mouth(+decal) per facepair rules; blink=
+yellingsadteeth,engine_mouth,sad,engine/faces/catalog.json,,,,,mouth-yellingsadteeth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+yellteeth,engine_mouth,angry,engine/faces/catalog.json,,,,,mouth-yellteeth.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Angry,engine_decal,decal,engine/faces/catalog.json,,,,,decal-Angry.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Blush,engine_decal,decal,engine/faces/catalog.json,,,,,decal-Blush.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Bruise,engine_decal,decal,engine/faces/catalog.json,,,,,decal-Bruise.png,pair eyes+mouth(+decal) per facepair rules; blink=
+CartoonyTearDro,engine_decal,decal,engine/faces/catalog.json,,,,,decal-CartoonyTearDro.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Normal,engine_decal,decal,engine/faces/catalog.json,,,,,decal-Normal.png,pair eyes+mouth(+decal) per facepair rules; blink=
+TearDrop,engine_decal,decal,engine/faces/catalog.json,,,,,decal-TearDrop.png,pair eyes+mouth(+decal) per facepair rules; blink=
+TearDrops,engine_decal,decal,engine/faces/catalog.json,,,,,decal-TearDrops.png,pair eyes+mouth(+decal) per facepair rules; blink=
+Super Super Happy Face,marketplace_classic_face,,https://www.roblox.com/catalog/494291269,494291269,18,Roblox,,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Smile,marketplace_classic_face,,https://www.roblox.com/catalog/144075659,144075659,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Classic Female - Face,marketplace_classic_face,,https://www.roblox.com/catalog/4018627046,4018627046,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Chill,marketplace_classic_face,,https://www.roblox.com/catalog/7074764,7074764,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Check It,marketplace_classic_face,,https://www.roblox.com/catalog/7074786,7074786,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+The Winning Smile,marketplace_classic_face,,https://www.roblox.com/catalog/616380929,616380929,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Man Face,marketplace_classic_face,,https://www.roblox.com/catalog/86487700,86487700,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Woman Face,marketplace_classic_face,,https://www.roblox.com/catalog/86487766,86487766,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Freckles,marketplace_classic_face,,https://www.roblox.com/catalog/12145366,12145366,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Drool,marketplace_classic_face,,https://www.roblox.com/catalog/7074893,7074893,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Epic Face,marketplace_classic_face,,https://www.roblox.com/catalog/42070576,42070576,18,Roblox,,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Stitchface,marketplace_classic_face,,https://www.roblox.com/catalog/8329679,8329679,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Glee,marketplace_classic_face,,https://www.roblox.com/catalog/7074729,7074729,18,Roblox,75,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Joyful Smile,marketplace_classic_face,,https://www.roblox.com/catalog/209995366,209995366,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Classic Male - Face,marketplace_classic_face,,https://www.roblox.com/catalog/4018617474,4018617474,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Classic Vampire,marketplace_classic_face,,https://www.roblox.com/catalog/7074836,7074836,18,Roblox,,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Err...,marketplace_classic_face,,https://www.roblox.com/catalog/20418658,20418658,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Silly Fun,marketplace_classic_face,,https://www.roblox.com/catalog/7699174,7699174,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Squiggle Mouth,marketplace_classic_face,,https://www.roblox.com/catalog/25166274,25166274,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+:],marketplace_classic_face,,https://www.roblox.com/catalog/18151826,18151826,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Laughing Fun,marketplace_classic_face,,https://www.roblox.com/catalog/226217449,226217449,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Mildly Irritated Face,marketplace_classic_face,,https://www.roblox.com/catalog/280988393,280988393,18,Roblox,,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Know-It-All Grin,marketplace_classic_face,,https://www.roblox.com/catalog/26424808,26424808,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Smiling Girl,marketplace_classic_face,,https://www.roblox.com/catalog/209994875,209994875,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+$.$,marketplace_classic_face,,https://www.roblox.com/catalog/10831558,10831558,18,Roblox,,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Blue Rock Star Smile,marketplace_classic_face,,https://www.roblox.com/catalog/1428409936,1428409936,18,Roblox,,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Cheerful Grin,marketplace_classic_face,,https://www.roblox.com/catalog/33321848,33321848,18,Roblox,,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Chubs,marketplace_classic_face,,https://www.roblox.com/catalog/7076110,7076110,18,Roblox,,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Classic Goof,marketplace_classic_face,,https://www.roblox.com/catalog/7074661,7074661,18,Roblox,,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Friendly Smile,marketplace_classic_face,,https://www.roblox.com/catalog/616381207,616381207,18,Roblox,0,,verified 2026-12-18 via economy.roblox.com/v2/assets/<id>/details; classic faces no longer surface in catalog search; reference only
+Orange Shades,marketplace_face_accessory,,https://www.roblox.com/catalog/376527500,376527500,42,Roblox,0,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Stylish Aviators,marketplace_face_accessory,,https://www.roblox.com/catalog/376526673,376526673,42,Roblox,0,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Sleek Sunglasses,marketplace_face_accessory,,https://www.roblox.com/catalog/121730727020320,121730727020320,42,Catalog Avatar Creator,0,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Femme Soule,marketplace_face_accessory,,https://www.roblox.com/catalog/98844129420490,98844129420490,42,The Silly Corporation,90,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Deal With It Meme Pixel Sunglasses,marketplace_face_accessory,,https://www.roblox.com/catalog/70671047184136,70671047184136,42,qliz,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+8-bit fish snack V2,marketplace_face_accessory,,https://www.roblox.com/catalog/93164909887339,93164909887339,42,notmoocha,55,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Shades,marketplace_face_accessory,,https://www.roblox.com/catalog/136457733167605,136457733167605,42,Prysm UGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+anime glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/86314641248471,86314641248471,42,01:33,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Official Desir’s Analysis Spell Circle,marketplace_face_accessory,,https://www.roblox.com/catalog/133664564599541,133664564599541,42,Crunchyroll LLC,0,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+۶ৎ kawaii doll 3d eyes with lashes,marketplace_face_accessory,,https://www.roblox.com/catalog/86580378204047,86580378204047,42,soet,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Christmas Noob Face 4,marketplace_face_accessory,,https://www.roblox.com/catalog/77114547635728,77114547635728,42,Kitzyy.a,90,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+♡ ⋮ Cute Kawaii Emo Nerdy Mustache,marketplace_face_accessory,,https://www.roblox.com/catalog/112601868499057,112601868499057,42,naptimes,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+rose,marketplace_face_accessory,,https://www.roblox.com/catalog/127140356557975,127140356557975,42,aurified,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+black round rectangular tear drop glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/136417103367439,136417103367439,42,SNAKEYESS,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Chrome Skeleton Hands,marketplace_face_accessory,,https://www.roblox.com/catalog/102998971843452,102998971843452,42,get silly,60,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Y2K Star Chain Trendy Low Thin Siren Nerd Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/73764714382181,73764714382181,42,chibi dolls cafe,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Angry Mouth,marketplace_face_accessory,,https://www.roblox.com/catalog/78617272060425,78617272060425,42,Re:PUFF,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+black mustache,marketplace_face_accessory,,https://www.roblox.com/catalog/78989566349825,78989566349825,42,texturized,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Blood stained cracked glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/72228496847961,72228496847961,42,KarmaWoIfie,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/102702422571506,102702422571506,42,princesqua,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black mustache,marketplace_face_accessory,,https://www.roblox.com/catalog/95343010923651,95343010923651,42,SUPER EPIC ITEMS,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Celebrity Bling,marketplace_face_accessory,,https://www.roblox.com/catalog/6239323549,6239323549,42,rk_dev,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/15284805647,15284805647,42,aehanjibrael,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Christmas,marketplace_face_accessory,,https://www.roblox.com/catalog/99390056782510,99390056782510,42,princesqua,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Rockstar Punk Silver Extreme Piercing Set,marketplace_face_accessory,,https://www.roblox.com/catalog/75517793065233,75517793065233,42,eden gan,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/122082758491029,122082758491029,42,Visora,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Thin Rimmed Low Glasses ,marketplace_face_accessory,,https://www.roblox.com/catalog/18557389382,18557389382,42,Outback Ent,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+୨୧: white ribbon eyepatch low / chibi,marketplace_face_accessory,,https://www.roblox.com/catalog/18648573074,18648573074,42,pawhprint,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+y2k chrome glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/135767906768153,135767906768153,42,Driftline Collectives,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/86952016572779,86952016572779,42,princesqua,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+♡ wispy lashes,marketplace_face_accessory,,https://www.roblox.com/catalog/16687323428,16687323428,42,Snoopsie,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Deal With It Meme Pixel Sunglasses,marketplace_face_accessory,,https://www.roblox.com/catalog/110528555273527,110528555273527,42,qliz,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+low anime moe manga top lashes ,marketplace_face_accessory,,https://www.roblox.com/catalog/101439406027500,101439406027500,42,injectn,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Green Pencil,marketplace_face_accessory,,https://www.roblox.com/catalog/117521022236498,117521022236498,42,Magmic Wears,149,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Ski Mask,marketplace_face_accessory,,https://www.roblox.com/catalog/102406711512569,102406711512569,42,Valeag,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Dirty Bandage Blindfold,marketplace_face_accessory,,https://www.roblox.com/catalog/134721172715164,134721172715164,42,Bingus Corner,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Freckled Lash Extensions Makeup,marketplace_face_accessory,,https://www.roblox.com/catalog/92979478591706,92979478591706,42,dolli UGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+square glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/122826675130178,122826675130178,42,Plaything Games,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Tragedy,marketplace_face_accessory,,https://www.roblox.com/catalog/13702160,13702160,42,Roblox,90,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Bayonetta Office Siren Style Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/119487979632609,119487979632609,42,333 trinity,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+christmas,marketplace_face_accessory,,https://www.roblox.com/catalog/72551247712306,72551247712306,42,halah xmas,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+⋮ ⚠︎┆blood stained eye patch ,marketplace_face_accessory,,https://www.roblox.com/catalog/95273284167511,95273284167511,42,ourcoffin,55,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Big Silly Eyes And Silly Tongue,marketplace_face_accessory,,https://www.roblox.com/catalog/88343369227039,88343369227039,42,Levi's Hype UGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Top Braces Blue ,marketplace_face_accessory,,https://www.roblox.com/catalog/92582853449346,92582853449346,42,Alorine,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Dog filter with glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/72232140581948,72232140581948,42,$ilentHe4rt,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Bear Face Mask,marketplace_face_accessory,,https://www.roblox.com/catalog/1192464705,1192464705,42,Roblox,100,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Emo Gothic Y2K Glasses Chain Black,marketplace_face_accessory,,https://www.roblox.com/catalog/129442970600130,129442970600130,42,Only Emo Gothic,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+♡ gothic laced ribbon mask white,marketplace_face_accessory,,https://www.roblox.com/catalog/96708313304217,96708313304217,42,pianokeys,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Low Glasses Thick Round Black Kawaii Cutesy Cat,marketplace_face_accessory,,https://www.roblox.com/catalog/113278516370326,113278516370326,42,Gatas Only,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Low Droopy Kitty Glasses w/ Pink Bow in Black,marketplace_face_accessory,,https://www.roblox.com/catalog/14365048863,14365048863,42,Y3Kᅠ,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Scarf Neck Mask (Low),marketplace_face_accessory,,https://www.roblox.com/catalog/93095347285282,93095347285282,42,Rektway,55,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Dirty Head Bandages,marketplace_face_accessory,,https://www.roblox.com/catalog/131412362779780,131412362779780,42,Smooths Medieval Fortress,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Anime Black Half-Rim Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/107639431021067,107639431021067,42,Lyis,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Red Christmas Santa Gift Tag,marketplace_face_accessory,,https://www.roblox.com/catalog/79045066166706,79045066166706,42,Kyu's UGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+♡ mink dollie lashes v2,marketplace_face_accessory,,https://www.roblox.com/catalog/18490822890,18490822890,42,Snoopsie UGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+vkei goth black face piercings,marketplace_face_accessory,,https://www.roblox.com/catalog/94153674189964,94153674189964,42,fading,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+𖹭 kaomoji paper face note scribble bleh,marketplace_face_accessory,,https://www.roblox.com/catalog/86227503191734,86227503191734,42,suqarcookies,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Mummy White Face Bandage Wrap,marketplace_face_accessory,,https://www.roblox.com/catalog/137450684477095,137450684477095,42,ithil,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Face Mask,marketplace_face_accessory,,https://www.roblox.com/catalog/131715655704289,131715655704289,42,Shadow Revenants,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Pencil,marketplace_face_accessory,,https://www.roblox.com/catalog/118360169335801,118360169335801,42,Magmic Wears,149,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Goatee,marketplace_face_accessory,,https://www.roblox.com/catalog/140468746932375,140468746932375,42,VireDero,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Designer Futuristic Sunglasses Black,marketplace_face_accessory,,https://www.roblox.com/catalog/107591037290127,107591037290127,42,Jenn Studios,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+chrome skeleton hand,marketplace_face_accessory,,https://www.roblox.com/catalog/73242435646813,73242435646813,42,get silly,60,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+goofy square glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/121680243677819,121680243677819,42,Plaything Games,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+coquette dark academia brown low glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/78589639609740,78589639609740,42,yzia,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Chrome Broken Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/117254447027475,117254447027475,42,bal3nci,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Money Shades (Draped),marketplace_face_accessory,,https://www.roblox.com/catalog/114300465871702,114300465871702,42,#BHI ENT!,105,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Cookie Treat,marketplace_face_accessory,,https://www.roblox.com/catalog/4875701013,4875701013,42,Kiouhei,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+[4 days ⏰] Anthracite Clockwork Shades,marketplace_face_accessory,,https://www.roblox.com/catalog/89535177502137,89535177502137,42,LARP COMMUNITYs,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Gold Clear Cartier Shades V2,marketplace_face_accessory,,https://www.roblox.com/catalog/73968717744720,73968717744720,42,Outback Ent,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Animated Red Eye Glare [ Right ],marketplace_face_accessory,,https://www.roblox.com/catalog/121059938714983,121059938714983,42,Rey x Noob,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Angel Fang Piercing Set,marketplace_face_accessory,,https://www.roblox.com/catalog/137430641305830,137430641305830,42,Blizzei,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Fake blood dripping,marketplace_face_accessory,,https://www.roblox.com/catalog/13540363353,13540363353,42,Blizzei,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Realistic Face Bandage Blindfold White,marketplace_face_accessory,,https://www.roblox.com/catalog/77447359811349,77447359811349,42,Only Y2K,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Huge Lips Pink Doll Baddie Big Duck Sausage Y2K,marketplace_face_accessory,,https://www.roblox.com/catalog/133607415508362,133607415508362,42,Gatas Only,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Low eye glasses + Beauty mole *Black*,marketplace_face_accessory,,https://www.roblox.com/catalog/16038757526,16038757526,42,yerinetta,96,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Flexico Black Cross Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/17164857317,17164857317,42,ShopFlexico,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+soft blush cute kawaii with nose,marketplace_face_accessory,,https://www.roblox.com/catalog/82136487216400,82136487216400,42,CariCanela,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Y2K Cyberstar Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/8207724090,8207724090,42,Disordinance's Dumpster,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Deluxe Star Shades - Black ,marketplace_face_accessory,,https://www.roblox.com/catalog/79388572415694,79388572415694,42,Zlosu,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/103749831795284,103749831795284,42,princesqua,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Round Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/113923731968300,113923731968300,42,princesqua,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+༘༘⋆ kawaii pink blush swirls [ ORIGINAL ],marketplace_face_accessory,,https://www.roblox.com/catalog/138259536905416,138259536905416,42,･ﾟ marimo,90,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/81350645574983,81350645574983,42,princesqua,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Femme Soule Obsessed Face,marketplace_face_accessory,,https://www.roblox.com/catalog/125919427901329,125919427901329,42,UGC Library,90,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+😛 Silly Smiling :P Tongue Mouth,marketplace_face_accessory,,https://www.roblox.com/catalog/129066706919260,129066706919260,42,Goobermart,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+♡ ꒰ (low) black big square glasses ꒱,marketplace_face_accessory,,https://www.roblox.com/catalog/73639179290451,73639179290451,42,dokichu,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Lace Blindfold With Cross,marketplace_face_accessory,,https://www.roblox.com/catalog/107287609031165,107287609031165,42,heartpurge,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Brown Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/117412495474740,117412495474740,42,Beautification,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Star Pimple Patchers,marketplace_face_accessory,,https://www.roblox.com/catalog/18418385382,18418385382,42,Antisocial Ent,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Low Eyeglasses,marketplace_face_accessory,,https://www.roblox.com/catalog/16770389930,16770389930,42,yumari,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+tactical sunglasses,marketplace_face_accessory,,https://www.roblox.com/catalog/13478010947,13478010947,42,WhoseTrade,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Cute Studded Red Cross Eyepatch low,marketplace_face_accessory,,https://www.roblox.com/catalog/104202564774786,104202564774786,42,Lyis,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Realistic Face Bandage Blindfold Black,marketplace_face_accessory,,https://www.roblox.com/catalog/95013901864351,95013901864351,42,Only Y2K,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/90674521788365,90674521788365,42,princesqua,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+.. 𐔌՞. .՞𐦯 dollie glasses in white .. zZz !!,marketplace_face_accessory,,https://www.roblox.com/catalog/113826622097367,113826622097367,42,nachu,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Cute Light Brown Nerdy Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/71724511715763,71724511715763,42,advercity,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/123607725197117,123607725197117,42,princesqua,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+♡ ⋮ Piercing Set Emo Vkei Punk In Black,marketplace_face_accessory,,https://www.roblox.com/catalog/85279520429755,85279520429755,42,naptimes,55,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Eyes 👀,marketplace_face_accessory,,https://www.roblox.com/catalog/123469773430793,123469773430793,42,Breaking Bloxz 2,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Silly Laugh Face,marketplace_face_accessory,,https://www.roblox.com/catalog/107501340254315,107501340254315,42,Rektway,90,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black Smart Meta Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/128095738377508,128095738377508,42,SleepyENT,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Pixel Swag Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/18818445106,18818445106,42,DevxZSpecter,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Black and Silver Square Sunglasses,marketplace_face_accessory,,https://www.roblox.com/catalog/12395517308,12395517308,42,BerryAveUGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Cartoon Animal Nose with White Freckles,marketplace_face_accessory,,https://www.roblox.com/catalog/108135246927843,108135246927843,42,TeaPoppy UGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/79069681013023,79069681013023,42,princesqua,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+.. 𐔌՞. .՞𐦯 dollie glasses in red .. zZz !!,marketplace_face_accessory,,https://www.roblox.com/catalog/122292195264201,122292195264201,42,nachu,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+sunglasses,marketplace_face_accessory,,https://www.roblox.com/catalog/102363544131570,102363544131570,42,WhoseTrade,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+pierced spiked emo gothic droopy elf ears; white,marketplace_face_accessory,,https://www.roblox.com/catalog/105511061227104,105511061227104,42,lost prayer,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Sun-Basked Freckles (1.0),marketplace_face_accessory,,https://www.roblox.com/catalog/10798419814,10798419814,42,ReddieTheTeddy,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+(Low) Cute Black Round Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/17519048492,17519048492,42,Post Archive UGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Brown and Gold Square Sunglasses,marketplace_face_accessory,,https://www.roblox.com/catalog/12395656419,12395656419,42,BerryAveUGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Cartoony Rainbow Bandana,marketplace_face_accessory,,https://www.roblox.com/catalog/17376120293,17376120293,42,SHOP CONVENIENT,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+cool red designer tactical sunglasses,marketplace_face_accessory,,https://www.roblox.com/catalog/13829051786,13829051786,42,WhoseTrade,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+♡ punk lashes w piercings (white liner),marketplace_face_accessory,,https://www.roblox.com/catalog/78467861086741,78467861086741,42,Snoopsie UGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+ ۶ৎ kawaii dollie 3D eyes with lashes,marketplace_face_accessory,,https://www.roblox.com/catalog/127819879429148,127819879429148,42,soet,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+juliete pink F.C🎭,marketplace_face_accessory,,https://www.roblox.com/catalog/127432367754383,127432367754383,42,Campany,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/128343515098268,128343515098268,42,UGC deluxe,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+ROakly Sunglasses (Black),marketplace_face_accessory,,https://www.roblox.com/catalog/15028865476,15028865476,42,Fijis UGC,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
+Nerd Glasses,marketplace_face_accessory,,https://www.roblox.com/catalog/11884330,11884330,42,Roblox,95,,"catalog.roblox.com search Accessories/FaceAccessories 2026-12-18; glasses/lashes/beards etc, NOT a classic face; reference only"
