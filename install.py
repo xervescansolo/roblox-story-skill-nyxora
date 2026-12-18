@@ -172,7 +172,32 @@ def main():
     tmp = tempfile.mkdtemp(prefix="in-this-town-install-")
     zip_path = os.path.join(tmp, ZIP_NAME)
     try:
-        download(RELEASE_URL, zip_path)
+        try:
+            download(RELEASE_URL, zip_path)
+        except urllib.error.HTTPError as exc:
+            if exc.code != 404:
+                raise
+            # GitHub's web upload caps files at 25 MB, so the maintainer may
+            # have attached the zip split into parts: .zip.000, .001, ...
+            print("Single zip not found; trying split parts (.zip.000, .001, ...)")
+            got = 0
+            with open(zip_path, "wb") as out:
+                for i in range(100):
+                    part_url = RELEASE_URL + ".%03d" % i
+                    try:
+                        req = urllib.request.Request(
+                            part_url, headers={"User-Agent": "in-this-town-skill-installer"})
+                        with urllib.request.urlopen(req) as resp:
+                            shutil.copyfileobj(resp, out)
+                    except urllib.error.HTTPError as part_exc:
+                        if part_exc.code == 404 and got:
+                            break
+                        raise
+                    got += 1
+                    print("  part %03d downloaded" % i)
+            if not got:
+                raise
+            print("Rejoined %d parts into %s" % (got, ZIP_NAME))
     except urllib.error.HTTPError as exc:
         print()
         print("ERROR: download failed with HTTP %s." % exc.code)
@@ -182,6 +207,8 @@ def main():
             print("  https://github.com/xervescansolo/roblox-story-skill-nyxora/releases")
             print("  -> Draft a new release -> tag v1.0.0 -> attach the file")
             print("     named EXACTLY: %s" % ZIP_NAME)
+            print("     (or its split parts %s.000, .001, ... if the" % ZIP_NAME)
+            print("      25 MB web-upload limit applies)")
             print("  -> Publish. Then re-run: python3 install.py")
         fallback_regenerate_bgm()
         ok, lines = assets_present()
