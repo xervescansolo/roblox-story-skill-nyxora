@@ -2,7 +2,7 @@
 // © 2026 Nyxora. See LICENSE. Personal video-making permitted; no redistribution.
 //
 // WHY THIS FILE EXISTS
-// The GitHub repo holds all code/docs/catalogs (263 text files). The
+// The GitHub repo holds all code/docs/catalogs (264 text files). The
 // 1001 binary assets (BGM/SFX audio, outfit/face/hair images, 3D kits,
 // vehicles, textures, fonts, example + reference videos; ~119 MB)
 // cannot live in git history sensibly, so they ship in the Release zip:
@@ -102,8 +102,8 @@ const FILES = [
  },
  {
   "path": "README.md",
-  "bytes": 9841,
-  "sha256": "46cbd0fd34e0026f741a44c732f54453651d9a162a29562a7f0ade40166ef651",
+  "bytes": 9922,
+  "sha256": "d64c782ddb809ce5a15aca77c8f3a8cb877a892995ea61ae8254783cbd6fb206",
   "category": "docs",
   "inRepo": true
  },
@@ -8712,8 +8712,8 @@ const FILES = [
  },
  {
   "path": "install.py",
-  "bytes": 8753,
-  "sha256": "24e74f9b6eefb5a75fa4b6477edd0d9fd36305790609308a07acfcb03441b351",
+  "bytes": 10083,
+  "sha256": "6fd4e89e5829ff7b7b8945242712110a8ddc4ddebcbd9ae9d7d7bed844793992",
   "category": "docs",
   "inRepo": true
  },
