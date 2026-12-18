@@ -18,6 +18,7 @@ script, voice and look; the agent runs everything.
 git clone https://github.com/xervescansolo/roblox-story-skill-nyxora.git
 cd roblox-story-skill-nyxora
 python3 install.py        # <-- downloads ALL binary assets automatically
+node main.js verify       # hash-checks all 1,264 files (BGM, SFX, outfits, ...)
 cd engine && node setup.mjs   # one-time engine install, prints READY
 ```
 
