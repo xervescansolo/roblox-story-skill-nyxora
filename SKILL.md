@@ -2,6 +2,10 @@
 name: in-this-town-roblox-shorts
 description: Use when someone asks to make an "In This Town" Roblox-style story Short (town-rule story, e.g. "In this town, everyone X except you"), a blocky classic-avatar 3D story video for YouTube Shorts / TikTok / Reels, or to voice, preview, fix or re-render one. Works with ANY AI agent that can run shell commands and edit files (Muse, Codex, ChatGPT with a workspace, Cursor, Gemini CLI, other). Bundles a complete three.js renderer (engine/), Fish Audio voice tooling (voicegen/), licensed + original BGM/SFX (audio/), reference material (reference/, clothing/, facial-reactions/) and examples (examples/). No Roblox Studio, no Blender, no marketplace skills needed.
 ---
+## Step 0 — Auto-install (do this first)
+
+If `audio/bgm/*.mp3`, `engine/faces/`, `engine/outfits/` or `engine/audio/sfx-kit/` are missing (a plain GitHub clone has code+docs only), run `python3 install.py` in this folder first. It downloads the full package zip (14 BGMs, SFX, faces, outfits, reference/example videos) from the GitHub Releases of xervescansolo/roblox-story-skill-nyxora and extracts it here. Never render with missing assets. Then run `node setup.mjs` in `engine/`, ask the user for their own Fish Audio API key in `.env` (never in chat), and continue below.
+
 
 # In This Town — Roblox Shorts (portable skill, engine v3.8)
 

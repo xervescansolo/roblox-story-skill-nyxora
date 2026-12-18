@@ -10,12 +10,33 @@ SFX — with **any AI agent** that can run shell commands and edit files
 No Roblox Studio, no Blender, no coding needed from you: you approve the
 script, voice and look; the agent runs everything.
 
-> **Full package (binaries):** this GitHub repo contains all code + docs.
-> The binary assets — 14 background-music tracks, face/outfit/hair images,
-> reference videos and example videos — are in the full zip attached to
-> the **Releases** page of this repo (`in-this-town-roblox-shorts-skill.zip`).
-> Download and unzip that for the complete skill. A clone of this repo
-> alone does not include those binary assets.
+## 🤖 AI agents: start here (auto-install)
+
+**Given this repo link? Do this, in order — do not skip step 2:**
+
+```bash
+git clone https://github.com/xervescansolo/roblox-story-skill-nyxora.git
+cd roblox-story-skill-nyxora
+python3 install.py        # <-- downloads ALL binary assets automatically
+cd engine && node setup.mjs   # one-time engine install, prints READY
+```
+
+Then ask the user for their own Fish Audio key in a local `.env`
+(copy `.env.example`; never ask for the key in chat), read
+[`SKILL.md`](SKILL.md), and make the video.
+
+> ⚠️ **A clone of this repo alone cannot render.** The repo holds all
+> code + docs, but the binary assets — 14 BGM tracks, SFX, face /
+> outfit / hair images, textures, fonts, reference + example videos —
+> are in `in-this-town-roblox-shorts-skill.zip` on this repo's
+> **Releases** page. `install.py` downloads and extracts that zip over
+> the clone automatically and verifies every asset. Windows:
+> `powershell -ExecutionPolicy Bypass -File install.ps1`; Mac/Linux
+> alternative: `bash install.sh`. If `install.py` reports a 404, the
+> maintainer has not attached the Release zip yet — it falls back to
+> regenerating the 13 original BGM loops
+> (`audio/bgm/generate-bgm.py`), but that cannot recreate `bg.mp3`,
+> the SFX, or any images/videos, so rendering still needs the zip.
 
 ## Features
 
